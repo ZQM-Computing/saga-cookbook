@@ -15,7 +15,7 @@ A **SAGA cookbook** for terrain analysis and geoscientific modeling from the com
 
 ## Repository role and status
 
-**Status:** Active, public — first CLI-inspection pattern written. CI validates shell syntax and exercises missing-binary, empty-output, unrelated-output, and nonzero-but-recognizable help cases with a fake CLI; actual SAGA runtime output must still be captured on a host with SAGA installed.
+**Status:** Active, public — one CLI-inspection pattern implemented. CI exercises missing-binary, empty-output, unrelated-output, and nonzero-but-recognizable help cases with a fake CLI, and checks shell syntax. No SAGA processing algorithm is executed; capture actual CLI output on a host with SAGA installed before claiming runtime validation.
 
 **What this repository is:** SAGA patterns — see the table below.
 
@@ -37,10 +37,9 @@ GIS analysts who run terrain and grid tools in batch.
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|---------------------|
-| 01 | [01-cmd-basics](examples/01-cmd-basics/README.md) | Written; runtime check pending | Check CLI availability and capture help output without assuming module IDs |
-| 02 | `02-terrain-attributes` | Slope, aspect, curvature, and wetness from a DEM |
-| 03 | `03-hydrology` | Flow routing and catchment tools |
-| 04 | `04-grid-tools` | Resampling, mosaicking, and grid algebra |
+| 01 | [01-cmd-basics](examples/01-cmd-basics/README.md) | Implemented; runtime check pending | Check CLI availability and capture help output without assuming module IDs |
+
+Planned patterns, not yet present as repository examples: terrain attributes, hydrology, and grid tools.
 
 ## Repository layout
 
@@ -56,7 +55,7 @@ saga-cookbook/
 ## Roadmap
 
 - Add a deterministic synthetic-grid terrain example, pin its SAGA module identifier and assert output creation.
-- Add hydrology and grid-processing patterns only after their CLI parameters and output semantics are verified against SAGA 9.12.4.
+- Add hydrology and grid-processing examples only after their CLI parameters and output semantics are verified against SAGA 9.12.4.
 
 ## Contributing
 
